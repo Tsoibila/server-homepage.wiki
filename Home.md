@@ -1,1 +1,1 @@
-**### No wiki, figure it out yourself.**
+### No wiki, figure it out yourself.
